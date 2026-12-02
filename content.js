@@ -1,4 +1,4 @@
-/* MediocreMom public content, published 2026-11-23T20:46:18 */
+/* MediocreMom public content, published 2026-12-01T21:14:58 */
 window.MM_SEED = {
   "about": {
     "name": "Laura",
@@ -3944,21 +3944,6 @@ window.MM_SEED = {
       "updated": "2026-10-04T01:31:27",
       "publishedAt": "2026-10-04T01:31:27",
       "sharedAt": "2026-10-04T01:31:27"
-    },
-    {
-      "id": "823mk9g",
-      "order": 222,
-      "src": "mm-fmutdf2y8jac1ccj.jpg",
-      "caption": "",
-      "album": "THE FUN STUFF",
-      "date": "2026-10-04",
-      "favorite": true,
-      "inActivity": false,
-      "status": "public",
-      "created": "2026-10-04T01:18:59",
-      "updated": "2026-10-04T01:51:55",
-      "publishedAt": "2026-10-04T01:45:47",
-      "sharedAt": "2026-10-04T01:45:47"
     },
     {
       "id": "j24j0sy",
